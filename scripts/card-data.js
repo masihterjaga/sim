@@ -5757,4 +5757,368 @@ const cardData = {
       "Final M.DMG Bonus": "26%"
     }
   },
+  
+  // Bakonawa
+  "Bakonawa Card [Day]": {
+    equip: "weapon",
+    quality: "gold",
+    stats: {
+      "Shadow Enhance": "16%",
+      "Ghost Enhance": "16%",
+      "Final M.PEN": "25%"
+    }
+  },
+  "Bakonawa Card [Night]": {
+    equip: "accessory",
+    quality: "gold",
+    stats: {
+      "Final M.DMG Bonus": "26.5%",
+      "Final M.PEN": "26.5%"
+    }
+  },
+  "Devoured Sea Dragon Card": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "Neutral Enhance": "16%",
+      "Wind Enhance": "16%",
+      "Final P.PEN": "20.5%"
+    }
+  },
+  "Sealed Sea Dragon Card": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "Fire Enhance": "16%",
+      "Poison Enhance": "16%",
+      "Crit DMG Bonus": "41%"
+    }
+  },
+
+  // VEINS 
+  "Wakwak Card": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "Bonus DMG to Fish": "22.5%",
+      "Bonus DMG to Insect": "22.5%"
+    }
+  },
+  "Cendrawasih Card": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "Bonus DMG to Formless": "22.5%",
+      "Bonus DMG to Undead": "22.5%"
+    }
+  },
+
+  // Sanrio
+  "Merry Cinnamoroll [Accessory]": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "Bonus DMG to Dragon": "22.5%",
+      "Bonus DMG to Brute": "22.5%"
+    }
+  },
+  "Playful Hello Kitty [Accessory]": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "Bonus DMG to Demi-Human": "22.5%",
+      "Bonus DMG to Plant": "22.5%"
+    }
+  },
+  "Elegant Cinnamoroll [Accessory]": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "Bonus DMG to Neutral Attribute Monster": "22.5%",
+      "Bonus DMG to Holy Attribute Monster": "22.5%"
+    }
+  },
+  "Gentle Hello Kitty [Accessory]": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "Bonus DMG to Undead Attribute Monster": "22.5%",
+      "Bonus DMG to Earth Attribute Monster": "22.5%"
+    }
+  },
+  "Merry Cinnamoroll [Weapon]": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "P.ATK": "18%",
+      "Final P.DMG Bonus": "18%"
+    }
+  },
+  "Playful Hello Kitty [Weapon]": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "M.ATK": "18%",
+      "Final M.DMG Bonus": "18%"
+    }
+  },
+  "Elegant Cinnamoroll [Backpack]": {
+    equip: "backpack",
+    quality: "blue",
+    stats: {
+      "Max HP": "144000",
+      "Wind Attribute RES": "40%"
+    }
+  },
+  "Gentle Hello Kitty [Backpack]": {
+    equip: "backpack",
+    quality: "blue",
+    stats: {
+      "Max HP": "144000",
+      "Fire Attribute RES": "40%"
+    }
+  },
+  "Zealous Cinnamoroll [Backpack]": {
+    equip: "backpack",
+    quality: "blue",
+    stats: {
+      "Max HP": "144000",
+      "Holy Attribute RES": "40%"
+    }
+  },
+  "Pure Hello Kitty [Backpack]": {
+    equip: "backpack",
+    quality: "blue",
+    stats: {
+      "Max HP": "144000",
+      "Neutral Attribute RES": "40%"
+    }
+  },
+  "Sweet Hello Kitty Card [Day]": {
+    equip: "weapon",
+    quality: "gold",
+    stats: {
+      "M.ATK": "21%",
+      "Final M.PEN": "35%",
+      "Debuff PEN": "10"
+    }
+  },
+  "Sweet Hello Kitty Card [Night]": {
+    equip: "accessory",
+    quality: "gold",
+    stats: {
+      "Final M.DMG Bonus": "24%",
+      "Fire Enhance": "40%",
+      "Shadow Enhance": "40%"
+    }
+  },
+  "Sweetheart Cinnamoroll Card [Day]": {
+    equip: "weapon",
+    quality: "gold",
+    stats: {
+      "P.ATK": "21%",
+      "Final P.PEN": "35%",
+      "Debuff PEN": "10"
+    }
+  },
+  "Sweetheart Cinnamoroll Card [Night]": {
+    equip: "accessory",
+    quality: "gold",
+    stats: {
+      "Final P.DMG Bonus": "24%",
+      "Holy Enhance": "40%",
+      "Poison Enhance": "40%"
+    }
+  },
+  "Lively Cinnamoroll Card [Day]": {
+    equip: "weapon",
+    quality: "gold",
+    stats: {
+      "P.ATK": "21%",
+      "Crit DMG Bonus": "70%",
+      "Debuff PEN": "10"
+    }
+  },
+  "Lively Cinnamoroll Card [Night]": {
+    equip: "accessory",
+    quality: "gold",
+    stats: {
+      "Final P.DMG Bonus": "24%",
+      "Fire Enhance": "40%",
+      "Ghost Enhance": "40%"
+    }
+  },
+  "Surprise Hello Kitty Card [Day]": {
+    equip: "backpack",
+    quality: "gold",
+    stats: {
+      "Debuff RES": "30",
+      "Wind Attribute RES": "120%"
+    }
+  },
+  "Surprise Hello Kitty Card [Night]": {
+    equip: "backpack",
+    quality: "gold",
+    stats: {
+      "Debuff RES": "30",
+      "Fire Attribute RES": "120%"
+    }
+  },
+  "Friendship Hello Kitty Card": {
+    equip: "backpack",
+    quality: "gold",
+    stats: {
+      "Debuff RES": "30",
+      "Holy Attribute RES": "120%"
+    }
+  },
+  "Frolic Cinnamoroll Card": {
+    equip: "backpack",
+    quality: "gold",
+    stats: {
+      "Debuff RES": "30",
+      "Neutral Attribute RES": "120%"
+    }
+  },
+  
+  // Xmas 2026
+  "Gingerbread Whisper [Day]": {
+    equip: "headgear",
+    quality: "gold",
+    stats: {
+      "Bonus DMG to Shadow Attribute Monster": "42%",
+      "Bonus DMG to Poison Attribute Monster": "42%",
+      "Final P.DMG Bonus": "16%"
+    }
+  },
+  "Gingerbread Whisper [Void]": {
+    equip: "headgear",
+    quality: "gold",
+    stats: {
+      "Bonus DMG to Wind Attribute Monster": "42%",
+      "Bonus DMG to Ghost Attribute Monster": "42%",
+      "Final P.DMG Bonus": "16%"
+    }
+  },
+  "Snowfall Gala [Day]": {
+    equip: "headgear",
+    quality: "gold",
+    stats: {
+      "Bonus DMG to Shadow Attribute Monster": "42%",
+      "Bonus DMG to Poison Attribute Monster": "42%",
+      "Final M.DMG Bonus": "16%"
+    }
+  },
+  "Snowfall Gala [Void]": {
+    equip: "headgear",
+    quality: "gold",
+    stats: {
+      "Bonus DMG to Wind Attribute Monster": "42%",
+      "Bonus DMG to Ghost Attribute Monster": "42%",
+      "Final M.DMG Bonus": "16%"
+    }
+  },
+  "Yeti's Wonderland [Weapon]": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "Holy Enhance": "16%",
+      "Poison Enhance": "16%",
+      "Final P.PEN": "20.5%"
+    }
+  },
+  "Yeti's Sweet Dream [Weapon]": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "Wind Enhance": "16%",
+      "Holy Enhance": "16%",
+      "Final M.PEN": "20.5%"
+    }
+  },
+  "Winter's Benediction [Weapon]": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "Fire Enhance": "16%",
+      "Shadow Enhance": "16%",
+      "Final P.PEN": "20.5%"
+    }
+  },
+  "Winter's Lullaby [Weapon]": {
+    equip: "weapon",
+    quality: "blue",
+    stats: {
+      "Fire Enhance": "16%",
+      "Shadow Enhance": "16%",
+      "Final M.PEN": "20.5%"
+    }
+  },
+  
+  // WOC Y1S3
+  "Golden Scale Oracle [Day]": {
+    equip: "cloak",
+    quality: "gold",
+    stats: {
+      "PVP Final M.DMG RED": "23.6%",
+      "Max HP%": "45%"
+    }
+  },
+  "Golden Scale Oracle [Night]": {
+    equip: "headgear",
+    quality: "gold",
+    stats: {
+      "PVP Final P.DMG Bonus": "25%",
+      "Final P.DMG Bonus": "20.5%"
+    }
+  },
+  "Feather of Truth [Day]": {
+    equip: "cloak",
+    quality: "gold",
+    stats: {
+      "PVP Final P.DMG RED": "23.6%",
+      "Max HP%": "45%"
+    }
+  },
+  "Feather of Truth [Night]": {
+    equip: "headgear",
+    quality: "gold",
+    stats: {
+      "PVP Final M.DMG Bonus": "25%",
+      "Final M.DMG Bonus": "20.5%"
+    }
+  },
+  "Path to the Beyond [Accessory]": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "PVP Final P.DMG Bonus": "14.5%",
+      "Final P.DMG Bonus": "14.5%"
+    }
+  },
+  "Path to Eternal Night [Accessory]": {
+    equip: "accessory",
+    quality: "blue",
+    stats: {
+      "PVP Final M.DMG Bonus": "14.5%",
+      "Final M.DMG Bonus": "14.5%"
+    }
+  },
+  "Path to the Beyond [Headgear]": {
+    equip: "headgear",
+    quality: "blue",
+    stats: {
+      "PVP Final P.DMG Bonus": "14.5%",
+      "P.ATK%": "14.5%"
+    }
+  },
+  "Path to Eternal Night [Headgear]": {
+    equip: "headgear",
+    quality: "blue",
+    stats: {
+      "PVP Final M.DMG Bonus": "14.5%",
+      "M.ATK%": "14.5%"
+    }
+  }
 };
+
